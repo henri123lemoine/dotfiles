@@ -126,7 +126,7 @@
     "feature-dev@claude-plugins-official": true,
     "frontend-design@claude-plugins-official": true,
     "astral@astral-sh": true,
-    "vercel@claude-plugins-official": true,
+    "vercel@claude-plugins-official": false,
     "slack@claude-plugins-official": true,
     "codex@openai-codex": true,
     "control-tower-dev@control-tower-plugins": true,
@@ -258,10 +258,10 @@
     ]
   },
   "alwaysThinkingEnabled": true,
-  "effortLevel": "high",
+  "effortLevel": "medium",
   "modelSettings": {
     "claude-opus-5.5": {
-      "effortLevel": "high"
+      "effortLevel": "medium"
     }
   },
   "askUserQuestionTimeout": "10m",
