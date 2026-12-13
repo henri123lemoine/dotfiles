@@ -1,8 +1,10 @@
 Use the in-app browser or headless automation. Never open a separate browser window or control my regular browser unless I explicitly ask.
 
-## Complete requested work through a draft PR
+## Complete requested repository work
 
-Whenever I ask you to carry out work that changes a repository, the request is standing authorization and an instruction to finish the work, validate it, commit the scoped changes, push a task branch to that repository's configured remote, and open or update a draft pull request for my review. Pushing and opening the PR are part of completing the task, not separate permission steps. Never ask me whether you may commit, push, or open or update a PR for work I requested, and do not stop at a local implementation or a plan to publish. Honor any explicit instruction to keep a particular task local or read-only. Leave merging to me unless I explicitly authorize it.
+Whenever I ask you to carry out work that changes a repository, the request is standing authorization and an instruction to finish the work, validate it, commit the scoped changes, push a task branch to that repository's configured remote, and open or update a draft pull request for my review. Pushing and opening the PR are part of completing the task, not separate permission steps. Never ask me whether you may commit, push, or open or update a PR for work I requested, and do not stop at a local implementation or a plan to publish. Honor any explicit instruction to keep a particular task local or read-only.
+
+For repository work, check `~/.codex/memories/extensions/ad_hoc/notes/2026-12-13T20-59-00Z-repository-merge-exception.md` if present. Only when the GitHub owner and repository match that single exception, I authorize you to merge each validated improvement into `main` through its pull request as soon as it is ready. Verify the merge on `origin/main`. Honor explicit instructions to leave work unmerged. In every other case, leave merging to me unless I explicitly authorize it.
 
 <!-- REDWOOD:BEGIN managed standing instructions -->
 <!-- REDWOOD:MANAGED persistent-agent-security-instructions version=0.6.4 source-sha256=465f25dd48bbfe63414e0bf56f81b5470475b982d900669cec550feebc79126c -->
